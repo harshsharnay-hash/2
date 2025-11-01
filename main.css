@@ -1,0 +1,107 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  padding: 20px;
+
+  /* Use flexbox to center the card on the page */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Recipe card container */
+.recipe-card {
+  background: white;
+  width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  overflow: hidden;
+}
+/* Card header */
+.card-header {
+  /* make header a positioning context for the difficulty badge */
+  position: relative;
+
+  background: linear-gradient(45deg, #FFA726, #FF7043);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* image inside header */
+.card-header img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 3px solid white;
+  display: inline-block;
+}
+
+/* difficulty badge (positioned in top-right of header) */
+.difficulty {
+  position: absolute;
+  top: 10px;      /* TODO: Use absolute positioning - top: 10px, right: 10px */
+  right: 10px;
+  background: #FFA726;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* Card body */
+.card-body {
+  padding: 20px;
+}
+
+/* Title */
+.card-body h2 {
+  /* TODO: Apply text-transform: uppercase */
+  text-transform: uppercase;
+
+  /* TODO: Set font-size to 1.5rem */
+  font-size: 1.5rem;
+
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Paragraphs */
+.card-body p {
+  color: #666;
+  /* TODO: Set line-height to 1.6 */
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* Details row */
+.details {
+  /* TODO: Use flexbox - display: flex */
+  display: flex;
+  /* TODO: Add gap: 8px between detail items */
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+/* individual detail items */
+.details span {
+background: #e0e0e0;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+  color: #666;
+}
